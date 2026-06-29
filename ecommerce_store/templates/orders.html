@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Orders</title>
+</head>
+<body>
+
+<h1>My Orders</h1>
+
+{% for order in orders %}
+
+<div style="border:1px solid black; padding:10px; margin:10px;">
+
+    <h3>Order ID: {{ order.id }}</h3>
+
+    <p>Total Amount: ₹{{ order.total_price }}</p>
+
+    <p>Date: {{ order.created_at }}</p>
+
+</div>
+
+{% endfor %}
+
+<a href="/">Home</a>
+
+</body>
+</html>
